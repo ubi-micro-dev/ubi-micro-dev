@@ -1,7 +1,11 @@
 # ubi-micro-dev
 > Pre-built micro container images for developers based on Red Hat UBI technology
 
-[✨ **Start Here: View the Container Collection and Image Reports** ✨](https://ubi-micro-dev.github.io/ubi-micro-dev/)
+> [!WARNING]
+> **This project is retired (December 2026).** The images are no longer
+> built, scanned or published, the container images have been removed
+> from GHCR, and the report site is offline. This repository is archived
+> and kept for reference only.
 
 ---
 
